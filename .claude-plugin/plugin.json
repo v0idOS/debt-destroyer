@@ -1,0 +1,13 @@
+{
+  "name": "debt-destroyer",
+  "description": "Forces the mapping and resolution of technical debt before shipping new features.",
+  "author": {
+    "name": "v0idOS"
+  },
+  "keywords": [
+    "technical-debt",
+    "refactoring",
+    "code-quality"
+  ],
+  "skills": "./skills"
+}
